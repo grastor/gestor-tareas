@@ -8,7 +8,7 @@ exports.seed = async (knex) => {
   await knex('users').del();
 
   // Reinicia los contadores de id para que el seed deje siempre los mismos ids
-  await knex.raw("DELETE FROM sqlite_sequence WHERE name IN ('tasks', 'team_members')");
+  await knex.raw("DELETE FROM sqlite_sequence WHERE name IN ('tasks', 'team_members', 'teams', 'users')");
 
   const hash = await hashPassword('Password123');
 
