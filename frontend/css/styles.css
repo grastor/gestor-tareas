@@ -174,3 +174,55 @@ button.danger {
 .form textarea {
     resize: vertical;
 }
+
+
+/*
+ * Autor: Roger Daniel Altamirano Ruiz
+ * Archivo: styles.css
+ * Descripción: Estilos para las vistas y sus avisos.
+ * Fecha: 15/12/2026
+ */
+
+/* Barra superior del dashboard */
+.topbar {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding: .75rem 1rem;
+    background: #1d2230;
+    color: #fff;
+}
+
+.topbar h1 {
+    font-size: 1.1rem;
+    margin: 0;
+    flex: 1;
+}
+
+/* Formularios de equipos y miembros */
+.inline {
+    display: flex;
+    gap: .5rem;
+    margin-top: .75rem;
+}
+
+.inline input {
+    flex: 1;
+}
+
+/* Avisos */
+.notice {
+    padding: .6rem 1rem;
+    margin: 0;
+    border-radius: 6px;
+}
+
+.notice.error {
+    background: #fde8ea;
+    color: #8a0017;
+}
+
+.notice.success {
+    background: #e2f5ea;
+    color: #14633a;
+}
